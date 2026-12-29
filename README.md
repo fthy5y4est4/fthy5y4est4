@@ -1,68 +1,66 @@
-Mojtaba
+Hey, I'm Mojtaba 👨‍💻
 
-Aspiring Data Scientist | Industrial Engineering | Machine Learning | Quantitative Research
+Tech Geek | Developer | Open-Source Enthusiast | Lifelong Learner
 
-I’m interested in understanding complex systems through data, mathematics, statistical reasoning, and computational methods.
+I'm passionate about technology, programming, computers, and exploring how things work under the hood.
 
-With an academic background in Industrial Engineering, I approach problems from a systems perspective: identifying patterns, modeling uncertainty, optimizing processes, and transforming ideas into practical solutions.
-
----
-
-About Me
-
-- 🎓 Industrial Engineering student with an analytical mindset.
-- 📊 Exploring data science, statistical analysis, and machine learning.
-- 📈 Interested in quantitative research and algorithmic trading.
-- 🐍 Developing Python-based analytical and automation projects.
-- 🤖 Exploring AI-powered tools and intelligent systems.
-- 🌐 Interested in open-source development and collaborative research.
-
-Technical Stack
-
-Programming
-
-"Python" · "SQL" · "C#"
-
-Data Science & Analytics
-
-"NumPy" · "Pandas" · "Jupyter Notebook" · "Matplotlib"
-
-Machine Learning
-
-"Scikit-learn" · "Statistical Learning" · "Predictive Modeling"
-
-Tools & Environment
-
-"Git" · "GitHub" · "Linux" · "Docker" · "VS Code"
-
-Research Interests
-
-- Data Science & Applied Machine Learning
-- Operations Research & Mathematical Optimization
-- Quantitative Finance & Algorithmic Trading
-- Statistical Inference & Predictive Analytics
-- Supply Chain Modeling & Analytics
-- Artificial Intelligence & Automation
-- OSINT & Data Intelligence
-
-Current Direction
-
-My current focus is on building a strong foundation in:
-
-- Python programming and data analysis.
-- SQL, databases, and data engineering fundamentals.
-- Probability, statistics, and mathematical modeling.
-- Machine learning algorithms and practical applications.
-- Quantitative strategies and systematic trading.
-- Reproducible research and open-source projects.
-
-My Approach
-
-«Understand before modeling.
-Question before assuming.
-Measure before concluding.
-Build before claiming.»
+I enjoy experimenting with new tools, building projects, exploring open-source software, and learning something new every day.
 
 ---
 
-Always learning. Always questioning. Always building.
+🧠 About Me
+
+- 💻 Passionate about programming and software development.
+- 🐧 Interested in Linux, operating systems, and computer internals.
+- 🤖 Exploring Artificial Intelligence, Machine Learning, and automation.
+- 🔐 Interested in cybersecurity, ethical hacking, and OSINT.
+- 🌐 Fascinated by networks, infrastructure, and emerging technologies.
+- 🛠️ I enjoy building, breaking, debugging, and improving things.
+
+⚡ Technologies & Tools
+
+Languages
+
+- Python
+- C#
+- SQL
+- JavaScript
+
+Development
+
+- Git & GitHub
+- VS Code
+- Docker
+- APIs
+- Linux CLI
+
+Interests
+
+- Artificial Intelligence
+- Cybersecurity
+- Open Source
+- Data Science
+- Automation
+- Networking
+- Reverse Engineering
+
+🔬 Currently Exploring
+
+- Building practical software projects
+- AI-powered applications and automation
+- Linux and self-hosted environments
+- Cybersecurity and OSINT tools
+- Data science and machine learning
+- Learning how complex systems work
+
+💡 My Philosophy
+
+«Stay curious. Keep experimenting. Understand how things work. Never stop building.»
+
+---
+
+📡 Find Me on GitHub
+
+Most of my repositories are experiments, projects, tools, and things I've built while learning.
+
+Explore. Experiment. Build. Repeat. 🚀
