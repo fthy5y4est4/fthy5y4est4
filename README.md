@@ -1,16 +1,59 @@
-## Hi there 👋
+Mojtaba
 
-<!--
-**fthy5y4est4/fthy5y4est4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Scientist · Industrial Engineering · Machine Learning · Quantitative Research
 
-Here are some ideas to get you started:
+I explore the intersection of data, mathematics, algorithms, and intelligent systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My background in Industrial Engineering shapes how I approach problems: analytical thinking, optimization, systems modeling, and turning complex problems into practical solutions.
+
+about
+
+- Industrial Engineering student.
+- Interested in Data Science, Machine Learning, and Statistical Modeling.
+- Exploring algorithmic trading and quantitative research.
+- Building Python-based data analysis and automation projects.
+- Interested in open-source software and AI-powered tools. 
+
+stack
+
+Languages
+
+"Python" · "SQL" · "C#"
+
+Data & Analytics
+
+"NumPy" · "Pandas" · "Jupyter" · "Matplotlib"
+
+Machine Learning
+
+"Scikit-learn" · "Statistical Learning" · "Predictive Modeling"
+
+Tools & Infrastructure
+
+"Git" · "GitHub" · "Linux" · "Docker" · "VS Code"
+
+research interests
+
+- Data Science & Machine Learning
+- Operations Research & Optimization
+- Quantitative Finance & Algorithmic Trading
+- Supply Chain Analytics
+- Statistical Modeling
+- Artificial Intelligence & Automation
+- OSINT & Data Intelligence
+
+current focus
+
+- Strengthening Python and SQL.
+- Developing practical data science projects.
+- Learning machine learning fundamentals.
+- Exploring quantitative models and trading systems.
+- Contributing to open-source projects.
+
+philosophy
+
+«Understand the system. Model the problem. Test the assumptions. Build the solution.»
+
+---
+
+Always learning. Always experimenting.
