@@ -1,59 +1,68 @@
 Mojtaba
 
-Aspiring Data Scientist · Industrial Engineering · Machine Learning · Quantitative Research
+Aspiring Data Scientist | Industrial Engineering | Machine Learning | Quantitative Research
 
-I explore the intersection of data, mathematics, algorithms, and intelligent systems.
+I’m interested in understanding complex systems through data, mathematics, statistical reasoning, and computational methods.
 
-My background in Industrial Engineering shapes how I approach problems: analytical thinking, optimization, systems modeling, and turning complex problems into practical solutions.
+With an academic background in Industrial Engineering, I approach problems from a systems perspective: identifying patterns, modeling uncertainty, optimizing processes, and transforming ideas into practical solutions.
 
-about
+---
 
-- Industrial Engineering student.
-- Interested in Data Science, Machine Learning, and Statistical Modeling.
-- Exploring algorithmic trading and quantitative research.
-- Building Python-based data analysis and automation projects.
-- Interested in open-source software and AI-powered tools. 
+About Me
 
-stack
+- 🎓 Industrial Engineering student with an analytical mindset.
+- 📊 Exploring data science, statistical analysis, and machine learning.
+- 📈 Interested in quantitative research and algorithmic trading.
+- 🐍 Developing Python-based analytical and automation projects.
+- 🤖 Exploring AI-powered tools and intelligent systems.
+- 🌐 Interested in open-source development and collaborative research.
 
-Languages
+Technical Stack
+
+Programming
 
 "Python" · "SQL" · "C#"
 
-Data & Analytics
+Data Science & Analytics
 
-"NumPy" · "Pandas" · "Jupyter" · "Matplotlib"
+"NumPy" · "Pandas" · "Jupyter Notebook" · "Matplotlib"
 
 Machine Learning
 
 "Scikit-learn" · "Statistical Learning" · "Predictive Modeling"
 
-Tools & Infrastructure
+Tools & Environment
 
 "Git" · "GitHub" · "Linux" · "Docker" · "VS Code"
 
-research interests
+Research Interests
 
-- Data Science & Machine Learning
-- Operations Research & Optimization
+- Data Science & Applied Machine Learning
+- Operations Research & Mathematical Optimization
 - Quantitative Finance & Algorithmic Trading
-- Supply Chain Analytics
-- Statistical Modeling
+- Statistical Inference & Predictive Analytics
+- Supply Chain Modeling & Analytics
 - Artificial Intelligence & Automation
 - OSINT & Data Intelligence
 
-current focus
+Current Direction
 
-- Strengthening Python and SQL.
-- Developing practical data science projects.
-- Learning machine learning fundamentals.
-- Exploring quantitative models and trading systems.
-- Contributing to open-source projects.
+My current focus is on building a strong foundation in:
 
-philosophy
+- Python programming and data analysis.
+- SQL, databases, and data engineering fundamentals.
+- Probability, statistics, and mathematical modeling.
+- Machine learning algorithms and practical applications.
+- Quantitative strategies and systematic trading.
+- Reproducible research and open-source projects.
 
-«Understand the system. Model the problem. Test the assumptions. Build the solution.»
+My Approach
+
+«Understand before modeling.
+Question before assuming.
+Measure before concluding.
+Build before claiming.»
 
 ---
 
-Always learning. Always experimenting.
+Always learning. Always questioning. Always building.
